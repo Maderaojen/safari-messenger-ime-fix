@@ -1,0 +1,22 @@
+{
+  "format": "platform-project/1",
+  "id": "safari-messenger-ime-fix",
+  "branch": "main",
+  "test": {
+    "syntax": {
+      "runs_with": [
+        "node"
+      ],
+      "needs": [],
+      "tiers": [
+        "pr"
+      ],
+      "run": "node --check messenger-ime-fix.user.js",
+      "retry_safe": true
+    }
+  },
+  "fleet": {
+    "repo": "github:Maderaojen/safari-messenger-ime-fix",
+    "name": "Messenger Safari IME Fix"
+  }
+}
